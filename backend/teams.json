@@ -1,0 +1,114 @@
+{
+  "teams": [
+    {
+      "id": "CSK",
+      "name": "Chennai Super Kings",
+      "short_name": "CSK",
+      "color": "#ffff3c",
+      "primary_color": "#005db9",
+      "captain": "Ruturaj Gaikwad",
+      "coach": "Stephen Fleming",
+      "home_ground": "M. A. Chidambaram Stadium",
+      "titles": 5
+    },
+    {
+      "id": "MI",
+      "name": "Mumbai Indians",
+      "short_name": "MI",
+      "color": "#004ba0",
+      "primary_color": "#004ba0",
+      "captain": "Hardik Pandya",
+      "coach": "Mark Boucher",
+      "home_ground": "Wankhede Stadium",
+      "titles": 5
+    },
+    {
+      "id": "RCB",
+      "name": "Royal Challengers Bengaluru",
+      "short_name": "RCB",
+      "color": "#000000",
+      "primary_color": "#ec1c24",
+      "captain": "Faf du Plessis",
+      "coach": "Andy Flower",
+      "home_ground": "M. Chinnaswamy Stadium",
+      "titles": 0
+    },
+    {
+      "id": "KKR",
+      "name": "Kolkata Knight Riders",
+      "short_name": "KKR",
+      "color": "#3a225d",
+      "primary_color": "#3a225d",
+      "captain": "Shreyas Iyer",
+      "coach": "Chandrakant Pandit",
+      "home_ground": "Eden Gardens",
+      "titles": 3
+    },
+    {
+      "id": "DC",
+      "name": "Delhi Capitals",
+      "short_name": "DC",
+      "color": "#00008b",
+      "primary_color": "#004da1",
+      "captain": "Rishabh Pant",
+      "coach": "Ricky Ponting",
+      "home_ground": "Arun Jaitley Stadium",
+      "titles": 0
+    },
+    {
+      "id": "SRH",
+      "name": "Sunrisers Hyderabad",
+      "short_name": "SRH",
+      "color": "#ff822a",
+      "primary_color": "#ff822a",
+      "captain": "Pat Cummins",
+      "coach": "Daniel Vettori",
+      "home_ground": "Rajiv Gandhi Stadium",
+      "titles": 1
+    },
+    {
+      "id": "RR",
+      "name": "Rajasthan Royals",
+      "short_name": "RR",
+      "color": "#ff6f61",
+      "primary_color": "#254aa5",
+      "captain": "Sanju Samson",
+      "coach": "Kumar Sangakkara",
+      "home_ground": "Sawai Mansingh Stadium",
+      "titles": 1
+    },
+    {
+      "id": "PBKS",
+      "name": "Punjab Kings",
+      "short_name": "PBKS",
+      "color": "#ed1c24",
+      "primary_color": "#ed1c24",
+      "captain": "Shikhar Dhawan",
+      "coach": "Trevor Bayliss",
+      "home_ground": "PCA Stadium",
+      "titles": 0
+    },
+    {
+      "id": "GT",
+      "name": "Gujarat Titans",
+      "short_name": "GT",
+      "color": "#1e2d5f",
+      "primary_color": "#1e2d5f",
+      "captain": "Shubman Gill",
+      "coach": "Ashish Nehra",
+      "home_ground": "Narendra Modi Stadium",
+      "titles": 1
+    },
+    {
+      "id": "LSG",
+      "name": "Lucknow Super Giants",
+      "short_name": "LSG",
+      "color": "#a5e6ee",
+      "primary_color": "#00a6b9",
+      "captain": "KL Rahul",
+      "coach": "Justin Langer",
+      "home_ground": "BRSABV Ekana Stadium",
+      "titles": 0
+    }
+  ]
+}
